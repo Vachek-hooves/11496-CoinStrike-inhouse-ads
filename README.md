@@ -5,6 +5,6 @@ This repository hosts the ad configuration and media for `com.coinstrike.hold.st
 - Feed: https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/config.json
 - Update `config.json` and media together, then push to `main`.
 - Keep the image URLs in this repository so this app does not depend on the 11981 ad feed.
-- The banner links to this app’s own Play listing (`com.coinstrike.hold.strike.coin`). That listing must be live for taps to resolve.
-- Fullscreen and rewarded creatives still promote `com.market.nook.oct`; review their destination and content rating before changing campaigns.
+- Every ad opens the `com.tracelab.delayline` Play listing (currently titled “Real COlN”).
+- The supplied artwork says “Coin Strike,” so the ad UI must clearly name the destination before publishing. Review the branding and content rating for this cross-promotion.
 - Set `engine_enabled` to `false` to stop serving ads.
