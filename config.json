@@ -1,0 +1,73 @@
+{
+  "engine_enabled": true,
+  "interstitial_every_n_actions": 4,
+  "interstitial_every_n_actions_max": 6,
+  "interstitial_min_interval_ms": 0,
+  "interstitial_min_watch_ms": 5000,
+  "rewarded_min_watch_ms": 15000,
+  "creatives": [
+    {
+      "id": "cross_promo_banner_1",
+      "format": "image",
+      "placements": [
+        "banner"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/banner_1.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
+      "weight": 1
+    },
+    {
+      "id": "cross_promo_slide_1",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/slide_1.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
+      "weight": 1
+    },
+    {
+      "id": "cross_promo_slide_2",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/slide_2.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
+      "weight": 1
+    },
+    {
+      "id": "cross_promo_slide_3",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/slide_3.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
+      "weight": 1
+    }
+  ]
+}
