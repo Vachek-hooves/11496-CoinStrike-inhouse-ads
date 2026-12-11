@@ -7,12 +7,12 @@
   "rewarded_min_watch_ms": 15000,
   "creatives": [
     {
-      "id": "coin_strike_banner_1",
+      "id": "coin_strike_banner_120x40",
       "format": "image",
       "placements": [
         "banner"
       ],
-      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/coin-strike-banner-120px.webp",
+      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/coin-strike-banner-120x40.webp",
       "icon_url": "",
       "title": "",
       "body": "",
