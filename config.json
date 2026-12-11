@@ -7,18 +7,18 @@
   "rewarded_min_watch_ms": 15000,
   "creatives": [
     {
-      "id": "cross_promo_banner_1",
+      "id": "coin_strike_banner_1",
       "format": "image",
       "placements": [
         "banner"
       ],
-      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/banner_1.png",
+      "image_url": "https://vachek-hooves.github.io/11496-CoinStrike-inhouse-ads/media/creative_banner.webp",
       "icon_url": "",
       "title": "",
       "body": "",
       "cta_text": "PLAY",
-      "bundle_id": "com.market.nook.oct",
-      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
+      "bundle_id": "com.coinstrike.hold.strike.coin",
+      "store_url": "https://play.google.com/store/apps/details?id=com.coinstrike.hold.strike.coin",
       "weight": 1
     },
     {
